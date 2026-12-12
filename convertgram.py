@@ -148,7 +148,7 @@ def processar_imagem(entrada_imagem, saida_audio, gerar_espectrograma=False):
         print(f"Audio saved to: {caminho_audio}\n")
 
 # Menu interativo
-#===========================
+#================
 def main():
     while True:
         print("============================")
