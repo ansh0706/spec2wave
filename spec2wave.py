@@ -19,7 +19,7 @@ except ImportError:
 
 # Nome e versão do programa
 #==========================
-nome_prog = "convertgram"
+nome_prog = "spec2wave"
 ver = "1.0"
 
 # Configurações padrão de processamento
@@ -200,4 +200,4 @@ if __name__ == "__main__":
     # Trata o encerramento pelo teclado
     #==================================
     except KeyboardInterrupt:
-        print(f"\nObrigado por usar o {nome_prog} v{ver}!")
+        print(f"\nAté mais!")
